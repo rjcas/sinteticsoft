@@ -1,32 +1,16 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es" class="scroll-smooth bg-slate-950">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sintetic Soft — Software de productividad local-first para Windows</title>
   <meta name="description" content="Suite de aplicaciones de escritorio rápidas, privadas y offline para Windows: ExpressNote, ExpressTask y ExpressPDF." />
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              dark: '#0B0F19',
-              card: '#111827',
-              border: '#1F2937'
-            }
-          }
-        }
-      }
-    }
-  </script>
 </head>
 <body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-blue-500 selection:text-white">
 
   <!-- Navbar -->
-  <header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/80 border-b border-slate-800/80">
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/85 border-b border-slate-800/80">
     <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
       <a href="#" class="flex items-center gap-2.5 font-bold text-lg tracking-tight">
         <span class="w-3 h-3 rounded-sm bg-gradient-to-tr from-blue-500 via-emerald-400 to-rose-500"></span>
@@ -34,8 +18,9 @@
       </a>
       <nav class="hidden md:flex items-center gap-8 text-sm text-slate-300">
         <a href="#apps" class="hover:text-white transition" data-i18n="nav_apps">Aplicaciones</a>
+        <a href="#capturas" class="hover:text-white transition" data-i18n="nav_shots">Capturas</a>
         <a href="#filosofia" class="hover:text-white transition" data-i18n="nav_philosophy">Filosofía</a>
-        <a href="privacy.html" class="hover:text-white transition" data-i18n="nav_privacy">Privacidad</a>
+        <a href="#privacidad" class="hover:text-white transition" data-i18n="nav_privacy">Privacidad</a>
         <a href="#soporte" class="hover:text-white transition" data-i18n="nav_support">Soporte</a>
       </nav>
       <button id="langToggle" class="text-xs font-medium px-3 py-1.5 rounded-md border border-slate-700 hover:border-slate-500 text-slate-300 transition">
@@ -61,8 +46,8 @@
         <a href="#apps" class="px-6 py-3 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-medium transition shadow-lg shadow-blue-600/20" data-i18n="hero_cta">
           Explorar la Suite
         </a>
-        <a href="#soporte" class="px-6 py-3 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-medium transition" data-i18n="hero_contact">
-          Contacto y Soporte
+        <a href="#capturas" class="px-6 py-3 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-medium transition" data-i18n="hero_shots">
+          Ver Capturas
         </a>
       </div>
     </div>
@@ -77,7 +62,7 @@
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">
-        
+
         <!-- ExpressNote (Azul) -->
         <article class="rounded-2xl bg-slate-900/90 border border-slate-800 p-7 flex flex-col justify-between hover:border-blue-500/50 transition">
           <div>
@@ -89,15 +74,15 @@
             </div>
             <h3 class="text-xl font-bold text-white mb-2">ExpressNote</h3>
             <p class="text-sm text-slate-400 mb-6 leading-relaxed" data-i18n="note_desc">
-              Gestor de notas cifradas con AES-256-GCM. Soporta Markdown, edición visual enriquecida, etiquetas inteligentes y bóvedas privadas protegidas por contraseña maestra.
+              Gestor de notas cifradas con AES-256-GCM. Soporta Markdown, edición visual enriquecida, libretas, etiquetas y bóvedas privadas protegidas por contraseña maestra.
             </p>
             <ul class="space-y-2 text-xs text-slate-300 mb-8">
-              <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> <span data-i18n="note_f1">Cifrado local AES-256-GCM y bloqueo automático</span></li>
+              <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> <span data-i18n="note_f1">Cifrado local AES-256-GCM, bloqueo y notas #sec</span></li>
               <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> <span data-i18n="note_f2">Modo Markdown y Bloc Visual con tablas</span></li>
               <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> <span data-i18n="note_f3">Exportación a PDF y respaldo cifrado .notas</span></li>
             </ul>
           </div>
-          <!-- Reemplazar href="#" por el link de Microsoft Store cuando esté publicada -->
+          <!-- Reemplazar href="#" por el enlace del Store cuando esté publicado -->
           <a href="#" aria-disabled="true" class="w-full py-2.5 px-4 rounded-lg bg-slate-800 text-slate-400 border border-slate-700 text-center text-sm font-medium cursor-not-allowed flex items-center justify-center gap-2">
             <span data-i18n="store_soon">Próximamente en Microsoft Store</span>
           </a>
@@ -117,12 +102,12 @@
               Organizador personal de tareas ágil y minimalista. Captura rápida global, filtros combinados, vista de calendario y notificaciones nativas de Windows sin distracciones.
             </p>
             <ul class="space-y-2 text-xs text-slate-300 mb-8">
-              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> <span data-i18n="task_f1">Entrada rápida desde cualquier lugar (Ctrl+Alt+Space)</span></li>
-              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> <span data-i18n="task_f2">Base de datos SQLite local y vista calendario .ics</span></li>
-              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> <span data-i18n="task_f3">Ejecución silenciosa en bandeja del sistema</span></li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> <span data-i18n="task_f1">Captura rápida global y atajos de teclado</span></li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> <span data-i18n="task_f2">Base de datos SQLite local y calendario .ics</span></li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> <span data-i18n="task_f3">Bandeja del sistema y tareas recurrentes</span></li>
             </ul>
           </div>
-          <!-- Reemplazar href="#" por el link de Microsoft Store cuando esté publicada -->
+          <!-- Reemplazar href="#" por el enlace del Store cuando esté publicado -->
           <a href="#" aria-disabled="true" class="w-full py-2.5 px-4 rounded-lg bg-slate-800 text-slate-400 border border-slate-700 text-center text-sm font-medium cursor-not-allowed flex items-center justify-center gap-2">
             <span data-i18n="store_soon">Próximamente en Microsoft Store</span>
           </a>
@@ -139,15 +124,15 @@
             </div>
             <h3 class="text-xl font-bold text-white mb-2">ExpressPDF</h3>
             <p class="text-sm text-slate-400 mb-6 leading-relaxed" data-i18n="pdf_desc">
-              Editor y organizador de documentos PDF 100% offline. Reordena páginas, edita texto directamente, aplica OCR integrado y anota documentos sin subir archivos a servidores externos.
+              Editor y organizador de documentos PDF 100% offline. Extrae o elimina páginas, edita texto directamente, aplica OCR integrado y usa fuentes nativas sin subir archivos.
             </p>
             <ul class="space-y-2 text-xs text-slate-300 mb-8">
-              <li class="flex items-center gap-2"><span class="text-rose-400">✓</span> <span data-i18n="pdf_f1">Reconocimiento óptico (OCR) en Español e Inglés</span></li>
-              <li class="flex items-center gap-2"><span class="text-rose-400">✓</span> <span data-i18n="pdf_f2">Edición directa de texto y fuentes nativas de Windows</span></li>
+              <li class="flex items-center gap-2"><span class="text-rose-400">✓</span> <span data-i18n="pdf_f1">Reconocimiento óptico (OCR) offline</span></li>
+              <li class="flex items-center gap-2"><span class="text-rose-400">✓</span> <span data-i18n="pdf_f2">Edición directa de texto y fuentes de Windows</span></li>
               <li class="flex items-center gap-2"><span class="text-rose-400">✓</span> <span data-i18n="pdf_f3">Privacidad total: tus PDF nunca salen de tu PC</span></li>
             </ul>
           </div>
-          <!-- Reemplazar href="#" por el link de Microsoft Store cuando esté publicada -->
+          <!-- Reemplazar href="#" por el enlace del Store cuando esté publicado -->
           <a href="#" aria-disabled="true" class="w-full py-2.5 px-4 rounded-lg bg-slate-800 text-slate-400 border border-slate-700 text-center text-sm font-medium cursor-not-allowed flex items-center justify-center gap-2">
             <span data-i18n="store_soon">Próximamente en Microsoft Store</span>
           </a>
@@ -157,22 +142,92 @@
     </div>
   </section>
 
+  <!-- Galería de Capturas -->
+  <section id="capturas" class="py-20 border-t border-slate-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <h2 class="text-2xl font-bold text-white mb-2" data-i18n="shots_heading">Capturas de pantalla</h2>
+          <p class="text-sm text-slate-400" data-i18n="shots_sub">Explorá las distintas vistas de cada aplicación de Sintetic Soft.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="selectApp('note')" id="tab-note" class="px-4 py-1.5 rounded-lg text-xs font-medium bg-blue-600 text-white transition">
+            ExpressNote (3)
+          </button>
+          <button onclick="selectApp('task')" id="tab-task" class="px-4 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 transition">
+            ExpressTask (5)
+          </button>
+          <button onclick="selectApp('pdf')" id="tab-pdf" class="px-4 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 transition">
+            ExpressPDF (4)
+          </button>
+        </div>
+      </div>
+
+      <div class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900/70 p-3 md:p-5 shadow-2xl">
+        <img
+          id="shot-img"
+          src="assets/screenshots/expressnote01.png"
+          alt="Captura 01 de ExpressNote"
+          class="w-full max-h-[540px] object-contain rounded-xl bg-slate-950"
+        />
+        <div class="mt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <p id="shot-label" class="text-xs text-slate-400">
+            ExpressNote — Captura 01 de 03 (expressnote01.png)
+          </p>
+          <div id="shot-thumbs" class="flex flex-wrap gap-1.5"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Filosofía -->
-  <section id="filosofia" class="py-20 border-t border-slate-900">
+  <section id="filosofia" class="py-20 border-t border-slate-900 bg-slate-900/20">
     <div class="max-w-5xl mx-auto px-6">
       <h2 class="text-2xl font-bold text-white mb-10 text-center" data-i18n="phil_heading">Por qué software Local-First</h2>
       <div class="grid md:grid-cols-3 gap-8 text-center">
-        <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800/60">
+        <div class="p-6 rounded-xl bg-slate-900/50 border border-slate-800/70">
           <h3 class="font-semibold text-white mb-2" data-i18n="phil_1_t">Privacidad por diseño</h3>
           <p class="text-sm text-slate-400" data-i18n="phil_1_d">Sin telemetría invasiva, sin cuentas obligatorias y sin almacenar tus documentos en servidores de terceros.</p>
         </div>
-        <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800/60">
+        <div class="p-6 rounded-xl bg-slate-900/50 border border-slate-800/70">
           <h3 class="font-semibold text-white mb-2" data-i18n="phil_2_t">Velocidad nativa</h3>
           <p class="text-sm text-slate-400" data-i18n="phil_2_d">Construidas con Rust y tecnologías web modernas para abrir al instante y consumir una fracción de RAM.</p>
         </div>
-        <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800/60">
+        <div class="p-6 rounded-xl bg-slate-900/50 border border-slate-800/70">
           <h3 class="font-semibold text-white mb-2" data-i18n="phil_3_t">Funciona sin internet</h3>
           <p class="text-sm text-slate-400" data-i18n="phil_3_d">Todas las funciones principales operan de manera completamente autónoma, estés conectado o no.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Política de Privacidad Integrada -->
+  <section id="privacidad" class="py-20 border-t border-slate-900">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="rounded-2xl bg-slate-900/70 border border-slate-800 p-8 md:p-10">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6 pb-6 border-b border-slate-800">
+          <div>
+            <h2 class="text-2xl font-bold text-white" data-i18n="priv_title">Política de Privacidad</h2>
+            <p class="text-xs text-slate-400 mt-1" data-i18n="priv_updated">Última actualización: Diciembre 2026 · Aplicable a ExpressNote, ExpressTask y ExpressPDF</p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 self-start">
+            Zero Data Collection
+          </span>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 text-sm text-slate-300 leading-relaxed">
+          <div>
+            <h3 class="font-semibold text-white mb-2" data-i18n="priv_h1">1. Sin recolección de datos</h3>
+            <p class="text-slate-400" data-i18n="priv_p1">
+              Las aplicaciones de Sintetic Soft operan íntegramente en tu equipo. No recopilamos, transmitimos, analizamos ni vendemos información personal, notas, tareas, archivos PDF ni métricas de uso en servidores externos.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-semibold text-white mb-2" data-i18n="priv_h2">2. Almacenamiento y cifrado local</h3>
+            <p class="text-slate-400" data-i18n="priv_p2">
+              Todos tus datos permanecen exclusivamente en el almacenamiento local de Windows. En ExpressNote, las notas protegidas emplean cifrado AES-256-GCM derivado de tu contraseña maestra, a la cual Sintetic Soft jamás tiene acceso.
+            </p>
+          </div>
         </div>
       </div>
     </div>
@@ -186,40 +241,75 @@
         <p class="text-xs text-slate-500 mt-1" data-i18n="footer_rights">© 2026 Sintetic Soft. Todos los derechos reservados.</p>
       </div>
       <div class="flex flex-wrap items-center gap-6">
-        <a href="privacy.html" class="hover:text-white transition" data-i18n="nav_privacy">Política de Privacidad</a>
+        <a href="#privacidad" class="hover:text-white transition" data-i18n="nav_privacy">Privacidad</a>
         <a href="mailto:info.sinteticsoft@proton.me" class="hover:text-white transition">info.sinteticsoft@proton.me</a>
       </div>
     </div>
   </footer>
 
-  <!-- Script minimalista de cambio de idioma ES / EN -->
   <script>
+    const galleries = {
+      note: {
+        color: "bg-blue-600 text-white",
+        title: "ExpressNote",
+        files: [
+          "assets/screenshots/expressnote01.png",
+          "assets/screenshots/expressnote02.png",
+          "assets/screenshots/expressnote03.png"
+        ]
+      },
+      task: {
+        color: "bg-emerald-600 text-white",
+        title: "ExpressTask",
+        files: [
+          "assets/screenshots/expresstask01.png",
+          "assets/screenshots/expresstask02.png",
+          "assets/screenshots/expresstask03.png",
+          "assets/screenshots/expresstask04.png",
+          "assets/screenshots/expresstask05.png"
+        ]
+      },
+      pdf: {
+        color: "bg-rose-600 text-white",
+        title: "ExpressPDF",
+        files: [
+          "assets/screenshots/expresspdf01.png",
+          "assets/screenshots/expresspdf02.png",
+          "assets/screenshots/expresspdf03.png",
+          "assets/screenshots/expresspdf04.png"
+        ]
+      }
+    };
+
     const translations = {
       en: {
         nav_apps: "Apps",
+        nav_shots: "Screenshots",
         nav_philosophy: "Philosophy",
-        nav_privacy: "Privacy Policy",
+        nav_privacy: "Privacy",
         nav_support: "Support",
         hero_badge: "100% Local-First · No Subscriptions · Built for Windows",
         hero_title: "Fast, private desktop tools without mandatory cloud lock-in.",
         hero_subtitle: "We craft lightweight Windows applications designed so your notes, tasks, and documents always stay under your control.",
         hero_cta: "Explore the Suite",
-        hero_contact: "Contact & Support",
+        hero_shots: "View Screenshots",
         apps_heading: "The Sintetic Suite",
         apps_sub: "Three focused tools engineered with high-performance native architecture and minimal memory footprint.",
-        note_desc: "AES-256-GCM encrypted note manager. Supports Markdown, rich visual editing, smart tags, and master-password protected private vaults.",
-        note_f1: "Local AES-256-GCM encryption & auto-lock",
+        note_desc: "AES-256-GCM encrypted note manager. Supports Markdown, rich visual editing, notebooks, tags, and master-password protected vaults.",
+        note_f1: "Local AES-256-GCM encryption, lock & #sec notes",
         note_f2: "Markdown & Visual Notepad modes with tables",
         note_f3: "PDF export & encrypted .notas backups",
         task_desc: "Agile and minimalist personal task manager. Global quick capture, combined filters, calendar view, and native Windows notifications.",
-        task_f1: "Global quick entry anywhere (Ctrl+Alt+Space)",
+        task_f1: "Global quick capture & keyboard shortcuts",
         task_f2: "Local SQLite database & .ics calendar view",
-        task_f3: "Silent system tray background operation",
-        pdf_desc: "100% offline PDF editor and organizer. Reorder pages, edit text directly, run built-in OCR, and annotate without uploading files.",
-        pdf_f1: "Built-in Optical Character Recognition (OCR)",
+        task_f3: "System tray support & recurring tasks",
+        pdf_desc: "100% offline PDF editor and organizer. Extract or delete pages, edit text directly, run built-in OCR, and use native Windows fonts.",
+        pdf_f1: "Built-in offline Optical Character Recognition (OCR)",
         pdf_f2: "Direct text editing & native Windows fonts",
         pdf_f3: "Total privacy: your PDFs never leave your PC",
         store_soon: "Coming Soon to Microsoft Store",
+        shots_heading: "Screenshots",
+        shots_sub: "Explore different views across each Sintetic Soft application.",
         phil_heading: "Why Local-First Software",
         phil_1_t: "Privacy by design",
         phil_1_d: "No invasive telemetry, no mandatory accounts, and no storing your documents on third-party servers.",
@@ -227,24 +317,87 @@
         phil_2_d: "Built with Rust and modern web technologies to launch instantly and use a fraction of system RAM.",
         phil_3_t: "Works offline",
         phil_3_d: "Every core feature works completely autonomously, whether you have an internet connection or not.",
+        priv_title: "Privacy Policy",
+        priv_updated: "Last updated: December 2026 · Applies to ExpressNote, ExpressTask, and ExpressPDF",
+        priv_h1: "1. Zero Data Collection",
+        priv_p1: "Sintetic Soft applications run entirely on your device. We do not collect, transmit, analyze, or sell personal data, notes, tasks, PDF files, or usage metrics on external servers.",
+        priv_h2: "2. Local Storage & Encryption",
+        priv_p2: "All your data remains exclusively in your local Windows storage. In ExpressNote, protected notes use AES-256-GCM encryption derived from your master password, which Sintetic Soft never has access to.",
         footer_rights: "© 2026 Sintetic Soft. All rights reserved."
       }
     };
 
-    let currentLang = 'es';
+    let currentLang = "es";
+    let activeApp = "note";
+    let activeIndex = 0;
+
     const originalEs = {};
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-      originalEs[el.getAttribute('data-i18n')] = el.textContent;
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      originalEs[el.getAttribute("data-i18n")] = el.textContent;
     });
 
-    document.getElementById('langToggle').addEventListener('click', () => {
-      currentLang = currentLang === 'es' ? 'en' : 'es';
-      document.documentElement.lang = currentLang;
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        el.textContent = currentLang === 'en' ? translations.en[key] : originalEs[key];
+    function updateShotLabel() {
+      const data = galleries[activeApp];
+      const filePath = data.files[activeIndex];
+      const num = String(activeIndex + 1).padStart(2, "0");
+      const total = String(data.files.length).padStart(2, "0");
+      const fileName = filePath.split("/").pop();
+      document.getElementById("shot-label").textContent = currentLang === "en"
+        ? `${data.title} — Screenshot ${num} of ${total} (${fileName})`
+        : `${data.title} — Captura ${num} de ${total} (${fileName})`;
+    }
+
+    function renderThumbButtons() {
+      const container = document.getElementById("shot-thumbs");
+      const files = galleries[activeApp].files;
+      container.innerHTML = "";
+
+      files.forEach((_, idx) => {
+        const num = String(idx + 1).padStart(2, "0");
+        const btn = document.createElement("button");
+        btn.textContent = num;
+        btn.className = idx === activeIndex
+          ? "px-2.5 py-1 rounded text-xs font-mono bg-slate-200 text-slate-950 font-semibold"
+          : "px-2.5 py-1 rounded text-xs font-mono bg-slate-800 text-slate-300 hover:bg-slate-700";
+        btn.onclick = () => showImage(activeApp, idx);
+        container.appendChild(btn);
       });
+    }
+
+    function showImage(appKey, index) {
+      activeApp = appKey;
+      activeIndex = index;
+      const data = galleries[appKey];
+      const filePath = data.files[index];
+      const num = String(index + 1).padStart(2, "0");
+
+      document.getElementById("shot-img").src = filePath;
+      document.getElementById("shot-img").alt = `Captura ${num} de ${data.title}`;
+      updateShotLabel();
+      renderThumbButtons();
+    }
+
+    function selectApp(appKey) {
+      ["note", "task", "pdf"].forEach(k => {
+        const tab = document.getElementById(`tab-${k}`);
+        tab.className = k === appKey
+          ? `px-4 py-1.5 rounded-lg text-xs font-medium ${galleries[k].color} transition`
+          : "px-4 py-1.5 rounded-lg text-xs font-medium bg-slate-800 text-slate-300 hover:bg-slate-700 transition";
+      });
+      showImage(appKey, 0);
+    }
+
+    document.getElementById("langToggle").addEventListener("click", () => {
+      currentLang = currentLang === "es" ? "en" : "es";
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        el.textContent = currentLang === "en" ? translations.en[key] : originalEs[key];
+      });
+      updateShotLabel();
     });
+
+    selectApp("note");
   </script>
 </body>
 </html>
