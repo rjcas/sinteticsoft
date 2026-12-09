@@ -2,6 +2,7 @@
 <html lang="es" class="scroll-smooth bg-slate-950">
 <head>
   <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="assets/icons/logo-sinteticsoft.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sintetic Soft — Software de productividad local-first</title>
   <meta name="description" content="Suite de aplicaciones de escritorio rápidas, privadas y offline: ExpressNote, ExpressTask y ExpressPDF para Windows y Linux." />
@@ -10,34 +11,39 @@
 <body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-blue-500 selection:text-white">
 
   <!-- Navbar -->
-  <header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/85 border-b border-slate-800/80">
-    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-      <a href="#inicio" onclick="navigateTo('home')" class="flex items-center gap-2.5 font-bold text-lg tracking-tight">
-        <span class="w-3 h-3 rounded-sm bg-gradient-to-tr from-blue-500 via-emerald-400 to-rose-500"></span>
-        <span>Sintetic Soft</span>
-      </a>
-      <nav class="hidden md:flex items-center gap-7 text-sm text-slate-300">
-        <a href="#apps" onclick="navigateTo('home', 'apps')" class="hover:text-white transition" data-i18n="nav_apps">Aplicaciones</a>
-        <a href="#filosofia" onclick="navigateTo('home', 'filosofia')" class="hover:text-white transition" data-i18n="nav_philosophy">Filosofía</a>
-        <a href="#privacidad" onclick="navigateTo('home', 'privacidad')" class="hover:text-white transition" data-i18n="nav_privacy">Privacidad</a>
-        <a href="#soporte" onclick="navigateTo('home', 'soporte')" class="hover:text-white transition" data-i18n="nav_support">Soporte</a>
-      </nav>
-      <button id="langToggle" class="text-xs font-medium px-3 py-1.5 rounded-md border border-slate-700 hover:border-slate-500 text-slate-300 transition">
-        EN / ES
-      </button>
-    </div>
-  </header>
+ <header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/85 border-b border-slate-800/80">
+  <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+    <nav class="flex items-center gap-6 md:gap-8 text-sm text-slate-300">
+      <a href="#inicio" onclick="navigateTo('home', 'inicio')" class="hover:text-white transition" data-i18n="nav_home">Inicio</a>
+      <a href="#apps" onclick="navigateTo('home', 'apps')" class="hover:text-white transition" data-i18n="nav_apps">Aplicaciones</a>
+      <a href="#filosofia" onclick="navigateTo('home', 'filosofia')" class="hidden sm:inline hover:text-white transition" data-i18n="nav_philosophy">Filosofía</a>
+      <a href="#privacidad" onclick="navigateTo('home', 'privacidad')" class="hidden sm:inline hover:text-white transition" data-i18n="nav_privacy">Privacidad</a>
+      <a href="#soporte" onclick="navigateTo('home', 'soporte')" class="hover:text-white transition" data-i18n="nav_support">Soporte</a>
+    </nav>
+    <button id="langToggle" class="text-xs font-medium px-3 py-1.5 rounded-md border border-slate-700 hover:border-slate-500 text-slate-300 transition">
+      EN / ES
+    </button>
+  </div>
+</header>
 
   <!-- ==================== VISTA 1: PORTADA PRINCIPAL ==================== -->
   <main id="home-view">
 
     <!-- Hero -->
-    <section id="inicio" class="relative overflow-hidden pt-20 pb-24 md:pt-28 md:pb-28">
-      <div class="max-w-4xl mx-auto px-6 text-center">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-xs text-slate-300 mb-6">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span data-i18n="hero_badge">100% Local-First · Sin suscripciones · Windows y Linux</span>
-        </div>
+    <section id="inicio" class="relative overflow-hidden pt-14 pb-24 md:pt-20 md:pb-28">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <div class="mb-7 flex justify-center">
+      <img
+        src="assets/icons/logo-sinteticsoft.png"
+        alt="Sintetic Soft — Tus datos. Tus herramientas. Tu control."
+        class="w-full max-w-md md:max-w-lg rounded-2xl border border-blue-400/25 shadow-2xl shadow-blue-950/60"
+      />
+    </div>
+
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-xs text-slate-300 mb-6">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+      <span data-i18n="hero_badge">100% Local-First · Sin suscripciones · Windows y Linux</span>
+    </div>
         <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight" data-i18n="hero_title">
           Herramientas de escritorio rápidas, privadas y sin nube obligatoria.
         </h1>
@@ -506,6 +512,7 @@
 
     const translations = {
       en: {
+        nav_home: "Home",
         nav_apps: "Apps",
         nav_philosophy: "Philosophy",
         nav_privacy: "Privacy",
