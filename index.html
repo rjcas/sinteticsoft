@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sintetic Soft — Software de productividad local-first para Windows</title>
+  <meta name="description" content="Suite de aplicaciones de escritorio rápidas, privadas y offline para Windows: ExpressNote, ExpressTask y ExpressPDF." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#0B0F19',
+              card: '#111827',
+              border: '#1F2937'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-blue-500 selection:text-white">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/80 border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 font-bold text-lg tracking-tight">
+        <span class="w-3 h-3 rounded-sm bg-gradient-to-tr from-blue-500 via-emerald-400 to-rose-500"></span>
+        <span>Sintetic Soft</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-slate-300">
+        <a href="#apps" class="hover:text-white transition" data-i18n="nav_apps">Aplicaciones</a>
+        <a href="#filosofia" class="hover:text-white transition" data-i18n="nav_philosophy">Filosofía</a>
+        <a href="privacy.html" class="hover:text-white transition" data-i18n="nav_privacy">Privacidad</a>
+        <a href="#soporte" class="hover:text-white transition" data-i18n="nav_support">Soporte</a>
+      </nav>
+      <button id="langToggle" class="text-xs font-medium px-3 py-1.5 rounded-md border border-slate-700 hover:border-slate-500 text-slate-300 transition">
+        EN / ES
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden pt-20 pb-24 md:pt-28 md:pb-32">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-xs text-slate-300 mb-6">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span data-i18n="hero_badge">100% Local-First · Sin suscripciones · Nativo en Windows</span>
+      </div>
+      <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight" data-i18n="hero_title">
+        Herramientas de escritorio rápidas, privadas y sin nube obligatoria.
+      </h1>
+      <p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-10" data-i18n="hero_subtitle">
+        Desarrollamos software liviano para Windows diseñado para que tus notas, tareas y documentos permanezcan siempre bajo tu control.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#apps" class="px-6 py-3 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-medium transition shadow-lg shadow-blue-600/20" data-i18n="hero_cta">
+          Explorar la Suite
+        </a>
+        <a href="#soporte" class="px-6 py-3 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-medium transition" data-i18n="hero_contact">
+          Contacto y Soporte
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Apps Section -->
+  <section id="apps" class="py-20 border-t border-slate-900 bg-slate-900/30">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="mb-14">
+        <h2 class="text-3xl font-bold text-white mb-3" data-i18n="apps_heading">La Suite Sintetic</h2>
+        <p class="text-slate-400" data-i18n="apps_sub">Tres herramientas enfocadas, construidas con arquitectura nativa de alto rendimiento y bajo consumo de memoria.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        
+        <!-- ExpressNote (Azul) -->
+        <article class="rounded-2xl bg-slate-900/90 border border-slate-800 p-7 flex flex-col justify-between hover:border-blue-500/50 transition">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-xl">
+                N
+              </div>
+              <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-800 text-slate-300">v2.0</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">ExpressNote</h3>
+            <p class="text-sm text-slate-400 mb-6 leading-relaxed" data-i18n="note_desc">
+              Gestor de notas cifradas con AES-256-GCM. Soporta Markdown, edición visual enriquecida, etiquetas inteligentes y bóvedas privadas protegidas por contraseña maestra.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 mb-8">
+              <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> <span data-i18n="note_f1">Cifrado local AES-256-GCM y bloqueo automático</span></li>
+              <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> <span data-i18n="note_f2">Modo Markdown y Bloc Visual con tablas</span></li>
+              <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> <span data-i18n="note_f3">Exportación a PDF y respaldo cifrado .notas</span></li>
+            </ul>
+          </div>
+          <!-- Reemplazar href="#" por el link de Microsoft Store cuando esté publicada -->
+          <a href="#" aria-disabled="true" class="w-full py-2.5 px-4 rounded-lg bg-slate-800 text-slate-400 border border-slate-700 text-center text-sm font-medium cursor-not-allowed flex items-center justify-center gap-2">
+            <span data-i18n="store_soon">Próximamente en Microsoft Store</span>
+          </a>
+        </article>
+
+        <!-- ExpressTask (Verde) -->
+        <article class="rounded-2xl bg-slate-900/90 border border-slate-800 p-7 flex flex-col justify-between hover:border-emerald-500/50 transition">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-xl">
+                T
+              </div>
+              <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-800 text-slate-300">v2.1</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">ExpressTask</h3>
+            <p class="text-sm text-slate-400 mb-6 leading-relaxed" data-i18n="task_desc">
+              Organizador personal de tareas ágil y minimalista. Captura rápida global, filtros combinados, vista de calendario y notificaciones nativas de Windows sin distracciones.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 mb-8">
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> <span data-i18n="task_f1">Entrada rápida desde cualquier lugar (Ctrl+Alt+Space)</span></li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> <span data-i18n="task_f2">Base de datos SQLite local y vista calendario .ics</span></li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> <span data-i18n="task_f3">Ejecución silenciosa en bandeja del sistema</span></li>
+            </ul>
+          </div>
+          <!-- Reemplazar href="#" por el link de Microsoft Store cuando esté publicada -->
+          <a href="#" aria-disabled="true" class="w-full py-2.5 px-4 rounded-lg bg-slate-800 text-slate-400 border border-slate-700 text-center text-sm font-medium cursor-not-allowed flex items-center justify-center gap-2">
+            <span data-i18n="store_soon">Próximamente en Microsoft Store</span>
+          </a>
+        </article>
+
+        <!-- ExpressPDF (Rojo) -->
+        <article class="rounded-2xl bg-slate-900/90 border border-slate-800 p-7 flex flex-col justify-between hover:border-rose-500/50 transition">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-12 h-12 rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 font-bold text-xl">
+                P
+              </div>
+              <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-800 text-slate-300">v1.1</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">ExpressPDF</h3>
+            <p class="text-sm text-slate-400 mb-6 leading-relaxed" data-i18n="pdf_desc">
+              Editor y organizador de documentos PDF 100% offline. Reordena páginas, edita texto directamente, aplica OCR integrado y anota documentos sin subir archivos a servidores externos.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 mb-8">
+              <li class="flex items-center gap-2"><span class="text-rose-400">✓</span> <span data-i18n="pdf_f1">Reconocimiento óptico (OCR) en Español e Inglés</span></li>
+              <li class="flex items-center gap-2"><span class="text-rose-400">✓</span> <span data-i18n="pdf_f2">Edición directa de texto y fuentes nativas de Windows</span></li>
+              <li class="flex items-center gap-2"><span class="text-rose-400">✓</span> <span data-i18n="pdf_f3">Privacidad total: tus PDF nunca salen de tu PC</span></li>
+            </ul>
+          </div>
+          <!-- Reemplazar href="#" por el link de Microsoft Store cuando esté publicada -->
+          <a href="#" aria-disabled="true" class="w-full py-2.5 px-4 rounded-lg bg-slate-800 text-slate-400 border border-slate-700 text-center text-sm font-medium cursor-not-allowed flex items-center justify-center gap-2">
+            <span data-i18n="store_soon">Próximamente en Microsoft Store</span>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Filosofía -->
+  <section id="filosofia" class="py-20 border-t border-slate-900">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-2xl font-bold text-white mb-10 text-center" data-i18n="phil_heading">Por qué software Local-First</h2>
+      <div class="grid md:grid-cols-3 gap-8 text-center">
+        <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800/60">
+          <h3 class="font-semibold text-white mb-2" data-i18n="phil_1_t">Privacidad por diseño</h3>
+          <p class="text-sm text-slate-400" data-i18n="phil_1_d">Sin telemetría invasiva, sin cuentas obligatorias y sin almacenar tus documentos en servidores de terceros.</p>
+        </div>
+        <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800/60">
+          <h3 class="font-semibold text-white mb-2" data-i18n="phil_2_t">Velocidad nativa</h3>
+          <p class="text-sm text-slate-400" data-i18n="phil_2_d">Construidas con Rust y tecnologías web modernas para abrir al instante y consumir una fracción de RAM.</p>
+        </div>
+        <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800/60">
+          <h3 class="font-semibold text-white mb-2" data-i18n="phil_3_t">Funciona sin internet</h3>
+          <p class="text-sm text-slate-400" data-i18n="phil_3_d">Todas las funciones principales operan de manera completamente autónoma, estés conectado o no.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Soporte -->
+  <footer id="soporte" class="py-12 border-t border-slate-900 bg-slate-950 text-sm text-slate-400">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <p class="font-semibold text-slate-200">Sintetic Soft</p>
+        <p class="text-xs text-slate-500 mt-1" data-i18n="footer_rights">© 2026 Sintetic Soft. Todos los derechos reservados.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-6">
+        <a href="privacy.html" class="hover:text-white transition" data-i18n="nav_privacy">Política de Privacidad</a>
+        <a href="mailto:info.sinteticsoft@proton.me" class="hover:text-white transition">info.sinteticsoft@proton.me</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script minimalista de cambio de idioma ES / EN -->
+  <script>
+    const translations = {
+      en: {
+        nav_apps: "Apps",
+        nav_philosophy: "Philosophy",
+        nav_privacy: "Privacy Policy",
+        nav_support: "Support",
+        hero_badge: "100% Local-First · No Subscriptions · Built for Windows",
+        hero_title: "Fast, private desktop tools without mandatory cloud lock-in.",
+        hero_subtitle: "We craft lightweight Windows applications designed so your notes, tasks, and documents always stay under your control.",
+        hero_cta: "Explore the Suite",
+        hero_contact: "Contact & Support",
+        apps_heading: "The Sintetic Suite",
+        apps_sub: "Three focused tools engineered with high-performance native architecture and minimal memory footprint.",
+        note_desc: "AES-256-GCM encrypted note manager. Supports Markdown, rich visual editing, smart tags, and master-password protected private vaults.",
+        note_f1: "Local AES-256-GCM encryption & auto-lock",
+        note_f2: "Markdown & Visual Notepad modes with tables",
+        note_f3: "PDF export & encrypted .notas backups",
+        task_desc: "Agile and minimalist personal task manager. Global quick capture, combined filters, calendar view, and native Windows notifications.",
+        task_f1: "Global quick entry anywhere (Ctrl+Alt+Space)",
+        task_f2: "Local SQLite database & .ics calendar view",
+        task_f3: "Silent system tray background operation",
+        pdf_desc: "100% offline PDF editor and organizer. Reorder pages, edit text directly, run built-in OCR, and annotate without uploading files.",
+        pdf_f1: "Built-in Optical Character Recognition (OCR)",
+        pdf_f2: "Direct text editing & native Windows fonts",
+        pdf_f3: "Total privacy: your PDFs never leave your PC",
+        store_soon: "Coming Soon to Microsoft Store",
+        phil_heading: "Why Local-First Software",
+        phil_1_t: "Privacy by design",
+        phil_1_d: "No invasive telemetry, no mandatory accounts, and no storing your documents on third-party servers.",
+        phil_2_t: "Native speed",
+        phil_2_d: "Built with Rust and modern web technologies to launch instantly and use a fraction of system RAM.",
+        phil_3_t: "Works offline",
+        phil_3_d: "Every core feature works completely autonomously, whether you have an internet connection or not.",
+        footer_rights: "© 2026 Sintetic Soft. All rights reserved."
+      }
+    };
+
+    let currentLang = 'es';
+    const originalEs = {};
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      originalEs[el.getAttribute('data-i18n')] = el.textContent;
+    });
+
+    document.getElementById('langToggle').addEventListener('click', () => {
+      currentLang = currentLang === 'es' ? 'en' : 'es';
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        el.textContent = currentLang === 'en' ? translations.en[key] : originalEs[key];
+      });
+    });
+  </script>
+</body>
+</html>
