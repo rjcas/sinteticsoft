@@ -692,26 +692,61 @@
     }
 
     // Formulario de soporte -> abre correo precompletado hacia info.sinteticsoft@proton.me
-    document.getElementById("supportForm").addEventListener("submit", function (e) {
-      e.preventDefault();
-      const name = document.getElementById("supName").value.trim();
-      const email = document.getElementById("supEmail").value.trim();
-      const app = document.getElementById("supApp").value;
-      const msg = document.getElementById("supMsg").value.trim();
+    // Formulario de soporte -> envío directo vía Formspree
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/xkjborpv";
 
-      const subject = encodeURIComponent(`[Sintetic Soft - ${app}] Consulta de ${name}`);
-      const body = encodeURIComponent(
-        `Nombre: ${name}\nCorreo de contacto: ${email}\nAplicación / Tema: ${app}\n\nMensaje:\n${msg}`
-      );
+document.getElementById("supportForm").addEventListener("submit", async function (e) {
+  e.preventDefault();
 
-      window.location.href = `mailto:info.sinteticsoft@proton.me?subject=${subject}&body=${body}`;
+  const submitBtn = this.querySelector('button[type="submit"]');
+  const feedback = document.getElementById("formFeedback");
+  const name = document.getElementById("supName").value.trim();
+  const email = document.getElementById("supEmail").value.trim();
+  const app = document.getElementById("supApp").value;
+  const msg = document.getElementById("supMsg").value.trim();
 
-      const feedback = document.getElementById("formFeedback");
-      feedback.textContent = currentLang === "en"
-        ? "Opening your email client addressed to info.sinteticsoft@proton.me..."
-        : "Abriendo tu cliente de correo hacia info.sinteticsoft@proton.me...";
-      feedback.classList.remove("hidden");
+  submitBtn.disabled = true;
+  feedback.classList.remove("hidden", "text-rose-400");
+  feedback.classList.add("text-slate-400");
+  feedback.textContent = currentLang === "en" ? "Sending message..." : "Enviando mensaje...";
+
+  try {
+    const response = await fetch(FORMSPREE_ENDPOINT, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Accept": "application/json"
+      },
+      body: JSON.stringify({
+        name: name,
+        email: email,
+        app: app,
+        message: msg
+      })
     });
+
+    if (response.ok) {
+      this.reset();
+      feedback.classList.remove("text-slate-400");
+      feedback.classList.add("text-emerald-400");
+      feedback.textContent = currentLang === "en"
+        ? "Message sent! We will reply as soon as possible."
+        : "¡Mensaje enviado! Te responderemos a la brevedad.";
+    } else {
+      throw new Error("Response not OK");
+    }
+  } catch (err) {
+    feedback.classList.remove("text-slate-400", "text-emerald-400");
+    feedback.classList.add("text-rose-400");
+    feedback.textContent = currentLang === "en"
+      ? "Could not send right now. Please write to info.sinteticsoft@proton.me."
+      : "No se pudo enviar ahora. Escribinos a info.sinteticsoft@proton.me.";
+  } finally {
+    submitBtn.disabled = false;
+  }
+});  
+    
+    //
 
     // Cambio de idioma ES / EN
     document.getElementById("langToggle").addEventListener("click", () => {
