@@ -12,7 +12,7 @@
 
   <!-- Navbar -->
  <header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/85 border-b border-slate-800/80">
-  <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+  <div class="max-w-6xl mx-auto px-6 h-16 relative flex items-center justify-center">
     <nav class="flex items-center gap-6 md:gap-8 text-sm text-slate-300">
       <a href="#inicio" onclick="navigateTo('home', 'inicio')" class="hover:text-white transition" data-i18n="nav_home">Inicio</a>
       <a href="#apps" onclick="navigateTo('home', 'apps')" class="hover:text-white transition" data-i18n="nav_apps">Aplicaciones</a>
@@ -20,7 +20,7 @@
       <a href="#privacidad" onclick="navigateTo('home', 'privacidad')" class="hidden sm:inline hover:text-white transition" data-i18n="nav_privacy">Privacidad</a>
       <a href="#soporte" onclick="navigateTo('home', 'soporte')" class="hover:text-white transition" data-i18n="nav_support">Soporte</a>
     </nav>
-    <button id="langToggle" class="text-xs font-medium px-3 py-1.5 rounded-md border border-slate-700 hover:border-slate-500 text-slate-300 transition">
+    <button id="langToggle" class="absolute right-6 text-xs font-medium px-3 py-1.5 rounded-md border border-slate-700 hover:border-slate-500 text-slate-300 transition">
       EN / ES
     </button>
   </div>
@@ -96,14 +96,14 @@
             </span>
           </article>
 
-          <!-- ExpressTask -->
+<!-- ExpressTask -->
           <article onclick="navigateTo('expresstask')" class="group cursor-pointer rounded-2xl bg-slate-900/90 border border-slate-800 p-7 flex flex-col justify-between hover:border-emerald-500/60 hover:-translate-y-1 transition duration-200">
             <div>
               <div class="flex items-center justify-between mb-6">
                 <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-xl">
                   T
                 </div>
-                <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-800 text-slate-300">v2.1</span>
+                <span class="text-xs font-mono px-2.5 py-1 rounded bg-emerald-500/15 border border-emerald-500/30 text-emerald-300">v2.1 · Disponible</span>
               </div>
               <h3 class="text-xl font-bold text-white mb-2 group-hover:text-emerald-400 transition">ExpressTask</h3>
               <p class="text-sm text-slate-400 mb-6 leading-relaxed" data-i18n="task_desc">
@@ -115,9 +115,21 @@
                 <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> <span data-i18n="task_f3">Bandeja del sistema y tareas recurrentes</span></li>
               </ul>
             </div>
-            <span class="w-full py-2.5 px-4 rounded-lg bg-emerald-600/15 group-hover:bg-emerald-600 text-emerald-300 group-hover:text-white border border-emerald-500/30 text-center text-sm font-medium transition">
-              <span data-i18n="view_app_btn">Ver aplicación y capturas →</span>
-            </span>
+            <div class="space-y-2.5">
+              <a
+                href="https://apps.microsoft.com/detail/9MZ2GM6J9LJF?hl=es-es&gl=AR&ocid=pdpshare"
+                target="_blank"
+                rel="noopener noreferrer"
+                onclick="event.stopPropagation()"
+                class="block w-full py-2.5 px-4 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-center text-sm font-semibold transition shadow-lg shadow-emerald-500/20"
+                data-i18n="btn_download_store"
+              >
+                Descargar en Microsoft Store
+              </a>
+              <span class="block w-full py-2 px-4 rounded-lg bg-slate-800/80 group-hover:bg-slate-800 text-slate-300 group-hover:text-white border border-slate-700/80 text-center text-xs font-medium transition">
+                <span data-i18n="view_app_btn">Ver aplicación y capturas →</span>
+              </span>
+            </div>
           </article>
 
           <!-- ExpressPDF -->
