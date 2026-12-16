@@ -81,7 +81,7 @@
                 <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-xl">
                   N
                 </div>
-                <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-800 text-slate-300">v2.0</span>
+                <span class="text-xs font-mono px-2.5 py-1 rounded bg-blue-500/15 border border-blue-500/30 text-blue-300">v2.0 · Disponible</span>
               </div>
               <h3 class="text-xl font-bold text-white mb-2 group-hover:text-blue-400 transition">ExpressNote</h3>
               <p class="text-sm text-slate-400 mb-6 leading-relaxed" data-i18n="note_desc">
@@ -104,12 +104,13 @@
               >
                 Descargar en Microsoft Store
               </a>
-              
+              <span class="block w-full py-2 px-4 rounded-lg bg-slate-800/80 group-hover:bg-slate-800 text-slate-300 group-hover:text-white border border-slate-700/80 text-center text-xs font-medium transition">
+                <span data-i18n="view_app_btn">Ver aplicación y capturas →</span>
+              </span>
             </div>
-            
           </article>
 
-<!-- ExpressTask -->
+          <!-- ExpressTask -->
           <article onclick="navigateTo('expresstask')" class="group cursor-pointer rounded-2xl bg-slate-900/90 border border-slate-800 p-7 flex flex-col justify-between hover:border-emerald-500/60 hover:-translate-y-1 transition duration-200">
             <div>
               <div class="flex items-center justify-between mb-6">
@@ -139,7 +140,9 @@
               >
                 Descargar en Microsoft Store
               </a>
-              
+              <span class="block w-full py-2 px-4 rounded-lg bg-slate-800/80 group-hover:bg-slate-800 text-slate-300 group-hover:text-white border border-slate-700/80 text-center text-xs font-medium transition">
+                <span data-i18n="view_app_btn">Ver aplicación y capturas →</span>
+              </span>
             </div>
           </article>
 
@@ -150,7 +153,7 @@
                 <div class="w-12 h-12 rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 font-bold text-xl">
                   P
                 </div>
-                <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-800 text-slate-300">v1.6</span>
+                <span class="text-xs font-mono px-2.5 py-1 rounded bg-rose-500/15 border border-rose-500/30 text-rose-300">v1.6 · Disponible</span>
               </div>
               <h3 class="text-xl font-bold text-white mb-2 group-hover:text-rose-400 transition">ExpressPDF</h3>
               <p class="text-sm text-slate-400 mb-6 leading-relaxed" data-i18n="pdf_desc">
@@ -162,28 +165,28 @@
                 <li class="flex items-center gap-2"><span class="text-rose-400">✓</span> <span data-i18n="pdf_f3">Privacidad total: tus PDF nunca salen de tu PC</span></li>
               </ul>
             </div>
-            
             <div class="space-y-2.5">
-  <a
-    href="https://apps.microsoft.com/detail/9P6FV5LJ8L2X?hl=es-es&gl=AR&ocid=pdpshare"
-    target="_blank"
-    rel="noopener noreferrer"
-    onclick="event.stopPropagation()"
-    class="block w-full py-2.5 px-4 rounded-lg bg-rose-600 hover:bg-rose-500 text-white text-center text-sm font-semibold transition shadow-lg shadow-rose-600/20"
-    data-i18n="btn_download_store"
-  >
-    Descargar en Microsoft Store
-  </a>
-
-</div>
-            
+              <a
+                href="https://apps.microsoft.com/detail/9P6FV5LJ8L2X?hl=es-es&gl=AR&ocid=pdpshare"
+                target="_blank"
+                rel="noopener noreferrer"
+                onclick="event.stopPropagation()"
+                class="block w-full py-2.5 px-4 rounded-lg bg-rose-600 hover:bg-rose-500 text-white text-center text-sm font-semibold transition shadow-lg shadow-rose-600/20"
+                data-i18n="btn_download_store"
+              >
+                Descargar en Microsoft Store
+              </a>
+              <span class="block w-full py-2 px-4 rounded-lg bg-slate-800/80 group-hover:bg-slate-800 text-slate-300 group-hover:text-white border border-slate-700/80 text-center text-xs font-medium transition">
+                <span data-i18n="view_app_btn">Ver aplicación y capturas →</span>
+              </span>
+            </div>
           </article>
 
         </div>
       </div>
 
       <!-- Suite Radio -->
-      <div class="mt-16 pt-12 border-t border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-6 mt-16 pt-12 border-t border-slate-800/80">
         <div class="mb-8">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-500/10 border border-violet-500/30 text-violet-300 text-xs font-medium mb-3">
             <span data-i18n="suite_radio_badge">Próximamente · Suite Radio</span>
@@ -194,7 +197,7 @@
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="grid md:grid-cols-3 gap-8">
           <!-- ExpressAudio -->
           <article class="rounded-2xl bg-slate-900/70 border border-slate-800/90 p-7 flex flex-col justify-between">
             <div>
