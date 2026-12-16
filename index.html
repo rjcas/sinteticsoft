@@ -65,10 +65,12 @@
     <!-- Apps Section -->
     <section id="apps" class="py-20 border-t border-slate-900 bg-slate-900/30">
       <div class="max-w-6xl mx-auto px-6">
-        <div class="mb-14">
-          <h2 class="text-3xl font-bold text-white mb-3" data-i18n="apps_heading">La Suite Sintetic</h2>
-          <p class="text-slate-400" data-i18n="apps_sub">Seleccioná una aplicación para ver sus características detalladas, capturas de pantalla y opciones de descarga.</p>
-        </div>
+        <div class="mb-8">
+        <h3 class="text-xl font-bold text-white" data-i18n="suite_productivity">Suite Productividad</h3>
+        <p class="text-sm text-slate-400" data-i18n="suite_productivity_sub">
+          Aplicaciones de escritorio rápidas, privadas y local-first para notas, tareas y documentos.
+        </p>
+      </div>
 
         <div class="grid md:grid-cols-3 gap-8">
 
@@ -159,6 +161,92 @@
                 <li class="flex items-center gap-2"><span class="text-rose-400">✓</span> <span data-i18n="pdf_f2">Edición directa de texto y fuentes del sistema</span></li>
                 <li class="flex items-center gap-2"><span class="text-rose-400">✓</span> <span data-i18n="pdf_f3">Privacidad total: tus PDF nunca salen de tu PC</span></li>
               </ul>
+            </div>
+                        <!-- Suite Radio -->
+            <div class="mt-16 pt-12 border-t border-slate-800/80">
+              <div class="mb-8">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-500/10 border border-violet-500/30 text-violet-300 text-xs font-medium mb-3">
+                  <span data-i18n="suite_radio_badge">Próximamente · Suite Radio</span>
+                </div>
+                <h3 class="text-xl font-bold text-white" data-i18n="suite_radio">Suite Radio</h3>
+                <p class="text-sm text-slate-400" data-i18n="suite_radio_sub">
+                  Herramientas de audio, automatización y catalogación diseñadas para emisoras y producción sonora.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- ExpressAudio -->
+                <article class="rounded-2xl bg-slate-900/70 border border-slate-800/90 p-7 flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between mb-6">
+                      <div class="w-12 h-12 rounded-xl bg-violet-500/10 border border-violet-500/30 flex items-center justify-center text-violet-400 font-bold text-xl">
+                        A
+                      </div>
+                      <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-800 text-slate-300" data-i18n="badge_coming_soon">Próximamente</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2">ExpressAudio</h4>
+                    <p class="text-sm text-slate-400 mb-6 leading-relaxed" data-i18n="audio_desc">
+                      Editor de audio por forma de onda y multipista para producción radial, con marcadores, ecualización, efectos y exportación rápida.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-300 mb-8">
+                      <li class="flex items-center gap-2"><span class="text-violet-400">✓</span> <span data-i18n="audio_f1">Edición de onda, recortes y marcadores M</span></li>
+                      <li class="flex items-center gap-2"><span class="text-violet-400">✓</span> <span data-i18n="audio_f2">Multipista con envolvente de volumen y mezcla</span></li>
+                      <li class="flex items-center gap-2"><span class="text-violet-400">✓</span> <span data-i18n="audio_f3">Procesamiento local sin dependencias de nube</span></li>
+                    </ul>
+                  </div>
+                  <span class="block w-full py-2.5 px-4 rounded-lg bg-slate-800/70 text-slate-400 border border-slate-700/70 text-center text-xs font-medium cursor-not-allowed" data-i18n="btn_coming_soon">
+                    Próximamente
+                  </span>
+                </article>
+
+                <!-- ExpressRadio -->
+                <article class="rounded-2xl bg-slate-900/70 border border-slate-800/90 p-7 flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between mb-6">
+                      <div class="w-12 h-12 rounded-xl bg-fuchsia-500/10 border border-fuchsia-500/30 flex items-center justify-center text-fuchsia-400 font-bold text-xl">
+                        R
+                      </div>
+                      <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-800 text-slate-300" data-i18n="badge_coming_soon">Próximamente</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2">ExpressRadio</h4>
+                    <p class="text-sm text-slate-400 mb-6 leading-relaxed" data-i18n="radio_desc">
+                      Automatización radial local-first con bloques horarios, rotación por categorías, tandas y reproducción autónoma de archivos locales.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-300 mb-8">
+                      <li class="flex items-center gap-2"><span class="text-fuchsia-400">✓</span> <span data-i18n="radio_f1">Grilla horaria y categorías musicales/comerciales</span></li>
+                      <li class="flex items-center gap-2"><span class="text-fuchsia-400">✓</span> <span data-i18n="radio_f2">Asistente manual en vivo y programación automática</span></li>
+                      <li class="flex items-center gap-2"><span class="text-fuchsia-400">✓</span> <span data-i18n="radio_f3">Base de datos local SQLite de alta confiabilidad</span></li>
+                    </ul>
+                  </div>
+                  <span class="block w-full py-2.5 px-4 rounded-lg bg-slate-800/70 text-slate-400 border border-slate-700/70 text-center text-xs font-medium cursor-not-allowed" data-i18n="btn_coming_soon">
+                    Próximamente
+                  </span>
+                </article>
+
+                <!-- ExpressTag -->
+                <article class="rounded-2xl bg-slate-900/70 border border-slate-800/90 p-7 flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between mb-6">
+                      <div class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 font-bold text-xl">
+                        G
+                      </div>
+                      <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-800 text-slate-300" data-i18n="badge_coming_soon">Próximamente</span>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-2">ExpressTag</h4>
+                    <p class="text-sm text-slate-400 mb-6 leading-relaxed" data-i18n="tag_desc">
+                      Ingesta por lotes, normalización de picos, renombrado estandarizado y edición de metadatos para preparar bibliotecas de audio.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-300 mb-8">
+                      <li class="flex items-center gap-2"><span class="text-purple-400">✓</span> <span data-i18n="tag_f1">Edición de etiquetas y renombrado masivo</span></li>
+                      <li class="flex items-center gap-2"><span class="text-purple-400">✓</span> <span data-i18n="tag_f2">Conversión de formatos y normalización de pico</span></li>
+                      <li class="flex items-center gap-2"><span class="text-purple-400">✓</span> <span data-i18n="tag_f3">Preparación directa para ingesta en ExpressRadio</span></li>
+                    </ul>
+                  </div>
+                  <span class="block w-full py-2.5 px-4 rounded-lg bg-slate-800/70 text-slate-400 border border-slate-700/70 text-center text-xs font-medium cursor-not-allowed" data-i18n="btn_coming_soon">
+                    Próximamente
+                  </span>
+                </article>
+              </div>
             </div>
             <div class="space-y-2.5">
   <a
