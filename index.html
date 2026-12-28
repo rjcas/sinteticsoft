@@ -10,21 +10,32 @@
 </head>
 <body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-blue-500 selection:text-white">
 
-  <!-- Navbar -->
- <header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/85 border-b border-slate-800/80">
-  <div class="max-w-6xl mx-auto px-6 h-16 relative flex items-center justify-center">
-    <nav class="flex items-center gap-6 md:gap-8 text-sm text-slate-300">
-      <a href="#inicio" onclick="navigateTo('home', 'inicio')" class="hover:text-white transition" data-i18n="nav_home">Inicio</a>
-      <a href="#apps" onclick="navigateTo('home', 'apps')" class="hover:text-white transition" data-i18n="nav_apps">Aplicaciones</a>
-      <a href="#filosofia" onclick="navigateTo('home', 'filosofia')" class="hidden sm:inline hover:text-white transition" data-i18n="nav_philosophy">Filosofía</a>
-      <a href="#privacidad" onclick="navigateTo('home', 'privacidad')" class="hidden sm:inline hover:text-white transition" data-i18n="nav_privacy">Privacidad</a>
-      <a href="#soporte" onclick="navigateTo('home', 'soporte')" class="hover:text-white transition" data-i18n="nav_support">Soporte</a>
-    </nav>
-    <button id="langToggle" class="absolute right-6 text-xs font-medium px-3 py-1.5 rounded-md border border-slate-700 hover:border-slate-500 text-slate-300 transition">
-      EN / ES
-    </button>
-  </div>
-</header>
+  
+ <!-- Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/85 border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-6 h-16 relative flex items-center justify-center">
+      <nav class="flex items-center gap-5 md:gap-7 text-sm text-slate-300">
+        <a href="#inicio" onclick="navigateTo('home', 'inicio')" class="hover:text-white transition" data-i18n="nav_home">Inicio</a>
+        <a href="#apps" onclick="navigateTo('home', 'apps')" class="hover:text-white transition" data-i18n="nav_apps">Aplicaciones</a>
+        <a href="#filosofia" onclick="navigateTo('home', 'filosofia')" class="hidden sm:inline hover:text-white transition" data-i18n="nav_philosophy">Filosofía</a>
+        <a href="#privacidad" onclick="navigateTo('home', 'privacidad')" class="hidden sm:inline hover:text-white transition" data-i18n="nav_privacy">Privacidad</a>
+        <a href="#soporte" onclick="navigateTo('home', 'soporte')" class="hover:text-white transition" data-i18n="nav_support">Soporte</a>
+        <a
+          href="https://cafecito.app/sinteticsoft"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden md:inline-flex items-center gap-1.5 text-amber-400 hover:text-amber-300 font-medium transition"
+          data-i18n="nav_coffee"
+        >
+          <span>☕</span>
+          <span>Invitar un cafecito</span>
+        </a>
+      </nav>
+      <button id="langToggle" class="absolute right-6 text-xs font-medium px-3 py-1.5 rounded-md border border-slate-700 hover:border-slate-500 text-slate-300 transition">
+        EN / ES
+      </button>
+    </div>
+  </header>
 
   <!-- ==================== VISTA 1: PORTADA PRINCIPAL ==================== -->
   <main id="home-view">
@@ -660,6 +671,7 @@
         nav_philosophy: "Philosophy",
         nav_privacy: "Privacy",
         nav_support: "Support",
+        nav_coffee: "Buy me a coffee",
         hero_badge: "100% Local-First · No Subscriptions · Windows & Linux",
         hero_title: "Fast, private desktop tools without mandatory cloud lock-in.",
         hero_subtitle: "We craft lightweight software designed so your notes, tasks, and documents always stay under your control.",
